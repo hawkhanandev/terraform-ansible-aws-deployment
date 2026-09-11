@@ -1,0 +1,11 @@
+galaxy_info:
+  author: hawkhanan
+  description: Install Nginx on EC2 instance
+  license: MIT
+  min_ansible_version: "2.2"
+  galaxy_tags:
+    - nginx
+    - web
+    - proxy
+
+dependencies: []
